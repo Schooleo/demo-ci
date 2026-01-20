@@ -11,6 +11,16 @@ def calculate_sum_and_average(numbers):
     average = total / len(numbers)
     return total, average
 
+# Hàm tính tổng 2 số
+def calculate_sum_two(num1, num2):
+    if not num1 or not num2:
+        raise ValueError("Các số không được rỗng nha.")
+    
+    if not isinstance(num1, int) or not isinstance(num2, int):
+        raise ValueError("Các đầu vào phải là số nguyên.")
+
+    return num1 + num2
+
 # Hàm nhập dãy số từ người dùng và xử lý lỗi
 def get_numbers_from_user():
     while True:
