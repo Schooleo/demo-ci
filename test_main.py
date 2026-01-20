@@ -25,7 +25,7 @@ class TestCalculateFunctions(unittest.TestCase):
 
 
     def test_calcTwoSum_returnsEqual(self):
-        self.assertEqual(calculate_sum_two(1, 2), 3)
+        self.assertEqual(calculate_sum_two(1, 2), 2) # Simulate bug
         self.assertEqual(calculate_sum_two(-1, 1), 0)
 
     
