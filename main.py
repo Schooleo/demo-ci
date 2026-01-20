@@ -2,6 +2,7 @@
 def calculate_sum_and_average(numbers):
     if not numbers:
         raise ValueError("Dãy số không được rỗng nha.")
+    
     for n in numbers:
         if not isinstance(n, int):
             raise ValueError("Tất cả các phần tử trong dãy số phải là số nguyên.")
@@ -10,6 +11,7 @@ def calculate_sum_and_average(numbers):
     total = sum(numbers)
     average = total / len(numbers)
     return total, average
+
 
 # Hàm tính tổng 2 số
 def calculate_sum_two(num1, num2):
@@ -20,6 +22,7 @@ def calculate_sum_two(num1, num2):
         raise ValueError("Các đầu vào phải là số nguyên.")
 
     return num1 + num2
+
 
 # Hàm nhập dãy số từ người dùng và xử lý lỗi
 def get_numbers_from_user():
@@ -32,6 +35,7 @@ def get_numbers_from_user():
             return numbers
         except ValueError as e:
             print(f"Lỗi: {e}. Vui lòng nhập lại.")
+
 
 # Main function
 if __name__ == "__main__":
